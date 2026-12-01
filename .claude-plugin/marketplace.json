@@ -1,0 +1,38 @@
+{
+  "name": "feruiz-skills",
+  "owner": {
+    "name": "Felipe Ruiz",
+    "url": "https://feruiz.com"
+  },
+  "metadata": {
+    "description": "Agent skills by Felipe Ruiz",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "team-productivity",
+      "description": "Compare an engineering team's delivery across periods from GitHub and Linear: commits, lines, pull requests, reviews and issues. Last 30 days vs the 30 before by default, any dates on request. Team-level only.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Felipe Ruiz",
+        "url": "https://feruiz.com"
+      },
+      "homepage": "https://github.com/feruiz/skills/tree/main/skills/team-productivity",
+      "repository": "https://github.com/feruiz/skills",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "engineering-metrics",
+        "productivity",
+        "github",
+        "linear",
+        "ai-adoption"
+      ],
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/team-productivity"
+      ]
+    }
+  ]
+}
