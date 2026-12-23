@@ -26,7 +26,7 @@ ln -s ~/src/feruiz-skills/skills/team-productivity ~/.claude/skills/team-product
 
 Ask Claude how the team is doing, and it compares the last 30 days with the 30 days before, from the team's GitHub history and Linear issues. Any dates work: "compare Q3 with Q2", "this month so far against last month", "every month since January", "how did we change since March 2025?".
 
-It grew out of [Measuring the impact of AI on an engineering team](https://feruiz.com/cases/ai-team-productivity), where the same counting showed a team going from 70 to 579 commits a month after it adopted Claude Code, in two clear steps. The skill turns that one-off study into something any team can run.
+It grew out of [Measuring the impact of AI on an engineering team](https://feruiz.com/cases/ai-team-productivity), a study of what one team delivered before and after it adopted Claude Code. The skill turns that one-off count into something any team can run.
 
 **What it measures.** Commits (the main measure), the people and days behind them, the size of a typical commit, lines of product code, tests, documentation and infrastructure, pull requests and their reviews, reverts, commits made with an AI agent, work outside office hours, and, from Linear, issues created and completed and how long they took. Over a long range it also finds the weeks where the level of work changed.
 

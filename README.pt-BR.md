@@ -26,7 +26,7 @@ ln -s ~/src/feruiz-skills/skills/team-productivity ~/.claude/skills/team-product
 
 Pergunte ao Claude como a equipe está indo, e ele compara os últimos 30 dias com os 30 dias anteriores, a partir do histórico do GitHub e das tarefas do Linear. Qualquer recorte funciona: "compare o terceiro trimestre com o segundo", "este mês até hoje contra o mês passado", "mês a mês desde janeiro", "como a gente mudou desde março de 2025?".
 
-Ele nasceu de [Medindo o impacto da IA numa equipe de engenharia](https://feruiz.com/pt/casos/ai-team-productivity), em que a mesma contagem mostrou uma equipe indo de 70 para 579 commits por mês depois de adotar o Claude Code, em dois degraus. O skill transforma aquele estudo pontual em algo que qualquer equipe pode rodar.
+Ele nasceu de [Medindo o impacto da IA numa equipe de engenharia](https://feruiz.com/pt/casos/ai-team-productivity), um estudo do que uma equipe entregou antes e depois de adotar o Claude Code. O skill transforma aquela contagem pontual em algo que qualquer equipe pode rodar.
 
 **O que ele mede.** Commits (a medida principal), as pessoas e os dias por trás deles, o tamanho de um commit típico, as linhas de código de produto, teste, documentação e infraestrutura, os pull requests e as revisões, os reverts, os commits feitos com um agente de IA, o trabalho fora do horário e, no Linear, as tarefas criadas e concluídas e quanto tempo levaram. Num período longo, ele também acha as semanas em que o patamar de trabalho mudou.
 
